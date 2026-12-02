@@ -1,7 +1,7 @@
 # 2026-06-09-ords-professional-patterns
 
 ## Overview
-Oracle REST Data Services (ORDS) professional handler template (`ords_handler_template.sql`) demonstrating structured audit error logging, per-client sliding-window rate limiting, input sanitization/validation, explicit projection without `SELECT *`, opaque internal error references, and commented ORDS REST module/template/handler registration blocks.
+Oracle REST Data Services (ORDS) professional handler template (`ords_handler_template.sql`) demonstrating structured audit error logging, per-client sliding-window rate limiting, input sanitization/validation, explicit projection without `SELECT *`, opaque internal error references, and commented ORDS REST module/template/handler registration blocks. *(Note: `test_ords_handler_template.sql` in this folder is an excluded test/diagnostic script.)*
 
 ## Interface
 - `[ords_handler_template.sql:api_error_log]` — Audit table (`log_id` identity PK, `error_codigo`, `error_mensaje`, `contexto`, `referencia`, `created_at`, `created_by`) with indexes `idx_api_error_log_ref` (`referencia`) and `idx_api_error_log_ts` (`created_at`).

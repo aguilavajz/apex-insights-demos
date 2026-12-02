@@ -1,6 +1,6 @@
 # apex-insights-demos Blueprint
 
-Official code repository for the **APEX Insights** blog series ([insigthsapex.vinnyum.tech](https://insigthsapex.vinnyum.tech)), with editorial and product documentation anchored in the Vinnyum Obsidian SOT (`01_vinnyum/contenido` / `01_vinnyum/productos/vinnyum-tools`).
+Official code repository for the **APEX Insights** blog series ([insightsapex.vinnyum.tech](https://insightsapex.vinnyum.tech)), with editorial and product documentation anchored in the Vinnyum Obsidian SOT (`01_vinnyum/contenido` / `01_vinnyum/productos/vinnyum-tools`).
 
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Oracle APEX](https://img.shields.io/badge/Oracle%20APEX-24.2-orange)
