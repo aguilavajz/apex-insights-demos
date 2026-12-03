@@ -1,13 +1,13 @@
 # Automated Testing with utPLSQL (Demo)
 
+## Overview
 This directory contains a self-contained example of Unit Testing in PL/SQL using the [utPLSQL](https://utplsql.org/) framework.
 It accompanies the article **"Automated Testing: utPLSQL for Backends"**.
 
-## 📂 Structure
-
-* `src/`: Contains the discount schema (`schema_discounts.sql`) and business logic (`pkg_orders.sql`).
-* `tests/`: Contains the test suite (`ut_pkg_orders.sql`).
-* `scripts/`: Helper scripts to install (`install.sql`) and run (`run_tests.sql`).
+## Subdirectories & Boundaries
+- `scripts`: [scripts/README.md](./scripts/README.md) — SQL*Plus / SQLcl runner scripts (`install.sql`, `run_tests.sql`) that install `schema_discounts.sql`, compile `pkg_orders` and `ut_pkg_orders`, query `user_objects`, and invoke `ut.run('orders')`.
+- `src`: [src/README.md](./src/README.md) — Discount schema (`schema_discounts.sql`) and production PL/SQL package `pkg_orders` (`calculate_total`).
+- `tests`: [tests/ut_pkg_orders.sql](./tests/ut_pkg_orders.sql) — Excluded test-only directory containing the `ut_pkg_orders` utPLSQL suite (`--%suitepath(orders)`).
 
 ## 🚀 Prerequisites
 
